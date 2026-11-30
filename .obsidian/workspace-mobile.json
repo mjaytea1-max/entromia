@@ -117,7 +117,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "00_Шаблоны/Шаблон_Персонаж.md",
+            "file": "content/ru/Пользовательская Информация/Индекс Аккаунта.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -176,6 +176,8 @@
   },
   "active": "7c0c140e1f110531",
   "lastOpenFiles": [
+    "content/ru/Персонажи/Загрязнение Аккаунта.md",
+    "content/ru/Лор/Эра 1, Гармония Конкордии.md",
     "content/ru/Локации/Архивы.md",
     "content/ru/Пользовательская Информация/Индекс Аккаунта.md",
     "content/ru/Лор/Эра 1, Гармория Конкордии.md",
@@ -201,8 +203,6 @@
     "content/ru/Локации/Орбитальное Кольцо.md",
     "content/ru/Локации/Нижний Мир.md",
     "content/ru/Локации/Коллизии.md",
-    "content/ru/Локации/Глитч-Зоны.md",
-    "content/ru/Локации/Без названия.md",
     "quartz/static/bg.jpg",
     "content/ru/Фракции",
     "content/ru/Пользовательская Информация",
