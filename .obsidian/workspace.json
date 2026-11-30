@@ -6,7 +6,7 @@
       {
         "id": "781b10681ced96fd",
         "type": "tabs",
-        "dimension": 71.55049786628734,
+        "dimension": 86.11111111111111,
         "children": [
           {
             "id": "6df8b72c0841a2a9",
@@ -27,7 +27,7 @@
       {
         "id": "4402eb640b99dd12",
         "type": "tabs",
-        "dimension": 28.449502133712663,
+        "dimension": 13.88888888888889,
         "children": [
           {
             "id": "577e6878770e9c91",
@@ -208,7 +208,7 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "577e6878770e9c91",
+  "active": "6df8b72c0841a2a9",
   "lastOpenFiles": [
     "content/ru/Пользовательская Информация/Индекс Аккаунта.md",
     "content/ru/Пользовательская Информация/ID-Кристалл.md",
