@@ -6,7 +6,7 @@
       {
         "id": "781b10681ced96fd",
         "type": "tabs",
-        "dimension": 79.47368421052632,
+        "dimension": 71.55049786628734,
         "children": [
           {
             "id": "6df8b72c0841a2a9",
@@ -27,7 +27,7 @@
       {
         "id": "4402eb640b99dd12",
         "type": "tabs",
-        "dimension": 20.526315789473685,
+        "dimension": 28.449502133712663,
         "children": [
           {
             "id": "577e6878770e9c91",
@@ -101,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 204.1666717529297
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "c7a1476370d22f8a",
@@ -209,9 +210,11 @@
   },
   "active": "6df8b72c0841a2a9",
   "lastOpenFiles": [
-    "content/ru/Локации/Архивы.md",
     "content/ru/Пользовательская Информация/Индекс Аккаунта.md",
-    "content/ru/Пользовательская Информация/Загрязнение Аккаунта.md",
+    "content/ru/Пользовательская Информация/ID-Кристалл.md",
+    "content/ru/Персонажи/Имокоут.md",
+    "content/ru/Персонажи/Загрязнение Аккаунта.md",
+    "content/ru/Локации/Архивы.md",
     "content/ru/Лор/Эра 1, Гармония Конкордии.md",
     "content/ru/Локации/Без названия.md",
     "content/ru/Локации/Орбитальное Кольцо.md",
@@ -235,8 +238,6 @@
     "content/eng/Фракции/Ring of Life.md",
     "content/eng/Фракции/Corporation Utility Bugs Entronomy.md",
     "content/eng/Фракции/Death Cult.md",
-    "content/eng/Фракции/Angels Of Symbiosis.md",
-    "content/eng/Пользовательская Информация/Регистрация Аккаунтов.md",
     "content/eng/Фракции",
     "content/eng/Пользовательская Информация",
     "content/eng/Персонажи",
