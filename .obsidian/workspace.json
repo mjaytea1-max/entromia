@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/ru/Пользовательская Информация/Индекс Аккаунта.md",
+                "file": "content/ru/Локации/Глитч-Зоны.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Индекс Аккаунта"
+              "title": "Глитч-Зоны"
             }
           }
         ]
@@ -101,8 +101,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "c7a1476370d22f8a",
@@ -208,15 +207,20 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "577e6878770e9c91",
+  "active": "6df8b72c0841a2a9",
   "lastOpenFiles": [
+    "content/ru/Локации/Камфорное Облако.md",
+    "content/ru/Локации/Виминтия.md",
+    "content/ru/Локации/Юсандент.md",
+    "content/ru/Локации/Санфмоцена.md",
+    "content/ru/Локации/Пиристенка.md",
+    "content/ru/Локации/Открытый Дуб.md",
     "content/ru/Пользовательская Информация/Индекс Аккаунта.md",
+    "content/ru/Локации/Корень Тиса.md",
     "content/ru/Пользовательская Информация/ID-Кристалл.md",
     "content/ru/Персонажи/Имокоут.md",
     "content/ru/Персонажи/Загрязнение Аккаунта.md",
-    "content/ru/Локации/Архивы.md",
     "content/ru/Лор/Эра 1, Гармония Конкордии.md",
-    "content/ru/Локации/Без названия.md",
     "content/ru/Локации/Орбитальное Кольцо.md",
     "content/ru/Index.md",
     "content/ru/Расы/Ангелы.md",
@@ -232,12 +236,7 @@
     "content/ru/Локации/Нижний Мир.md",
     "content/ru/Локации/Коллизии.md",
     "content/ru/Локации/Глитч-Зоны.md",
-    "content/ru/Архив миссий/Без названия.md",
-    "content/ru/Архив миссий/Без названия 1.md",
     "content/ru",
-    "content/eng/Фракции/Ring of Life.md",
-    "content/eng/Фракции/Corporation Utility Bugs Entronomy.md",
-    "content/eng/Фракции/Death Cult.md",
     "content/eng/Фракции",
     "content/eng/Пользовательская Информация",
     "content/eng/Персонажи",
